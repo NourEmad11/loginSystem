@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> JS assignment 10</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+
+  
+  <link rel="stylesheet" href="bootstrap.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+
+
+</head>
+<body>
+    <div class=" content container text-center p-5 mt-5 w-75 m-auto">
+        <h1 class="text-center pb-2">Smart Login System</h1>
+        <form>
+            <div class="mb-3">
+                <input type="text" class="form-control" id="SigninNameId" placeholder="Enter your name">
+            </div>
+            <div class="mb-3">
+                <input type="email" class="form-control" id="SigninEmailId" placeholder="Enter your email" oninput="validateUser(emailRegex,signinEmail)">
+                <p class="error text-start mt-1 d-none">*Enter a valid email </p>
+            </div>
+            <div class="mb-3">
+                <input type="password" class="form-control" id="SigninPasswordId" placeholder="Enter your password" oninput="validateUser(passwordRegex,signinPassword)">
+                <p class="error text-start mt-1 d-none">*password should be at least 8 characters, 1 uppercase, 1 lowercase, 1 number, 1 special character </p>
+            </div>
+            <div class="text-center">
+                <p class="alert text-center mt-2 d-none "> All inputs are required</p>
+                <p class="success text-center mt-2 d-none ">Success </p>
+                <button type="button" class="btn btn-outline-info mt-3" onclick="saveUser()">Sign Up</button>
+            </div>
+        </form>
+        <p class="mt-4"> You have an account? <a href="index.html"> Signin</a> </p>
+
+
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

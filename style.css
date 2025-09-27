@@ -1,0 +1,67 @@
+body{
+    background-color: #22313A;
+}
+h1{
+color: #18A2B8;
+font-size: 40px;
+font-weight: 500;
+font-family:Helvetica, sans-serif;
+}
+
+.btn{
+    width: 100%;
+   
+}
+.btn:hover{
+    color:white;
+}
+a{
+text-decoration: none;
+color: white;
+font-family:Helvetica, sans-serif;
+font-size: 16px;
+font-weight: 400;
+}
+a:hover{
+text-decoration:underline;
+}
+p{
+color: white;
+font-family:Helvetica, sans-serif ;
+font-size: 16px;
+font-weight: 400;
+}
+.content{
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+}
+.form-control {
+    background-color: transparent !important;
+    color: white!important;
+  }
+  .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7); /* make placeholder text lighter */
+  }
+.form-control:focus{
+    box-shadow: none;
+    border:1px solid #18A2B8;
+}
+.error{
+    font-size: 10px;
+    color:red;
+}
+.alert{
+    font-size: 16px;
+    color:red;
+}
+.success{
+    font-size: 16px;
+    color:green;
+}
+nav{
+  color: inherit  !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+button .my-btn{
+    width:200px
+
+}
